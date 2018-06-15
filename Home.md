@@ -3,4 +3,4 @@ Welcome to the Cansat wiki!
 
 http://cansat.kaist.ac.kr/bbs/board.php?bo_table=menu04_05_01&wr_id=7
 
-Made with Dongwon Lee(https://github.com/cchamchi/cansat.wiki.git)
+Made by Dongwon Lee(https://github.com/cchamchi/cansat.wiki.git)
