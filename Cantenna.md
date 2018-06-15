@@ -17,3 +17,5 @@
 증폭시키고 싶은 주파수에 따라 원통의 길이, 지름, active element 의 위치 및 길이가 정해 진다. 아래를 클릭하면 각각의 파라메터를 계산할수 있다. 중요한 것은 원통의 지름에 따라 증폭의 대역이
 
 [파라메터 계산기](https://www.changpuak.ch/electronics/cantenna.php)
+
+Dongwon Lee(https://github.com/cchamchi/cansat.wiki.git)
