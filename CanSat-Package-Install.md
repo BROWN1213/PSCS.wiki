@@ -22,3 +22,5 @@ CanSat Package의 경우 비공식 패키지이므로 보드매니저가 해당 
 이제 툴/보드 를 선택하시면 설치된 CanSat Package가 보이게 됩니다 Cansat(USB Atmega128 11M)을 선택하시면 됩니다.
 
 ![](https://github.com/cchamchi/images/raw/master/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202018-02-26%20%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB%2011.38.31.png)
+
+Dongwon Lee(https://github.com/cchamchi/cansat.wiki.git)
